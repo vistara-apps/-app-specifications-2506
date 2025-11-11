@@ -1,0 +1,9 @@
+.recharts-wrapper {
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .recharts-wrapper {
+    font-size: 10px;
+  }
+}
